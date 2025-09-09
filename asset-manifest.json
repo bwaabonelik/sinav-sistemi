@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/sinav-sistemi/static/css/main.e745ff06.css",
+    "main.js": "/sinav-sistemi/static/js/main.5edfb83d.js",
+    "static/js/453.54292a4b.chunk.js": "/sinav-sistemi/static/js/453.54292a4b.chunk.js",
+    "index.html": "/sinav-sistemi/index.html",
+    "main.e745ff06.css.map": "/sinav-sistemi/static/css/main.e745ff06.css.map",
+    "main.5edfb83d.js.map": "/sinav-sistemi/static/js/main.5edfb83d.js.map",
+    "453.54292a4b.chunk.js.map": "/sinav-sistemi/static/js/453.54292a4b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e745ff06.css",
+    "static/js/main.5edfb83d.js"
+  ]
+}
